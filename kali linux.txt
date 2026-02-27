@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sample Web Page</title>
+</head>
+<body>
+
+    <h1>Hello, World!</h1>
+    <p>This is a simple HTML sample page.</p>
+
+</body>
+</html>
